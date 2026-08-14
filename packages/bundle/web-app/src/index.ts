@@ -102,6 +102,8 @@ function webSurfacePrompt(webUrl: string): string {
     + updateContract
     + 'Starting another server does not update this GUI. '
     + 'The apps/web Vite entry builds the shell but is not a standalone application because only dsh web injects window.__DSH_BOOT__. '
+    + 'Do not stop, restart, unload, or replace the process serving this GUI from a shell command executed through this session. '
+    + 'That can terminate the command before recovery runs; use a supervisor outside this process or give the user the exact external action. '
     + 'Do not start a replacement server unless the user asks; if one is needed, use a managed background job and verify its exact URL.'
 }
 
